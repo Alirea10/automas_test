@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automas_test"
+version = "0.1.0"
+description = "A test plugin for the MAS-Team plugin system"
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.0"]
+
+[project.entry-points."auto_mas.plugins"]
+test = "test.plugin:Plugin"
+
+[tool.setuptools.packages.find]
+where = ["src"]
